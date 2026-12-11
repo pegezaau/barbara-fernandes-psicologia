@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Bárbara Fernandes | Psicologia Clínica em Faro</title>
+<meta name="description" content="Dra. Bárbara R. O. Fernandes, psicóloga clínica em Faro e online. TCC e EMDR para adultos com ansiedade, fobias e trauma. OPP 19494. Fale no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>
+:root{--maroon:#6b2731;--maroon-d:#4e1b22;--maroon-dd:#381218;--rose:#c98a7a;--rose-d:#a96a5c;--rose-l:#f6e8e2;--cream:#faf6f0;--ivory:#fffdf9;--ink:#3a2326;--mut:#7a6663;--line:#eadfd8}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.12;color:var(--ink)}
+h1 em,h2 em{font-style:italic;font-weight:500;color:var(--rose-d)}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:var(--rose-d)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--maroon-d);color:#fff;font-weight:700;font-size:16px;padding:16px 28px;border-radius:999px;border:0;cursor:pointer;transition:.25s}
+.btn:hover{background:var(--maroon-dd);transform:translateY(-2px)}
+.btn .wa-ic{width:20px;height:20px;flex:none}
+.micro{font-size:13px;color:var(--mut);margin-top:12px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.pill{font-size:13px;font-weight:700;color:var(--maroon-d);background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--maroon-d);border-bottom:1px solid rgba(255,255,255,.15)}
+.hd{display:flex;align-items:center;justify-content:space-between;padding:12px 24px;gap:16px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{height:44px;width:44px;border-radius:12px}
+.brand b{font-family:'Fraunces',serif;font-size:19px;color:#f7ece6;display:block;line-height:1.1}
+.brand span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#e3c4b8;font-weight:700}
+.menu-btn{display:none;background:none;border:1px solid rgba(255,255,255,.4);color:var(--ivory);border-radius:10px;padding:9px 12px;font-size:15px;cursor:pointer}
+nav{display:flex;gap:26px;font-weight:600;font-size:14px;color:#efe2db}
+nav a:hover{color:#fff}
+.hd .btn{padding:12px 22px;font-size:14px;background:#fff;color:var(--maroon-d)}
+.hd .btn:hover{background:var(--rose-l)}
+/* hero */
+.hero{padding:64px 0 72px;background:linear-gradient(180deg,#f4e9e2 0%,var(--cream) 100%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(36px,4.4vw,54px);margin:14px 0 10px}
+.hero .sub{font-size:19px;font-weight:800;color:var(--ink);line-height:1.35}
+.hero p.lead{font-size:16px;color:var(--mut);margin-top:12px;max-width:560px}
+.hero .cta-row{margin-top:24px}
+.quote-tile{background:#fff;border:1px solid var(--line);border-radius:24px;padding:36px 32px;box-shadow:0 24px 60px rgba(78,27,34,.14)}
+.quote-tile .qmark{font-family:'Fraunces',serif;font-size:64px;line-height:.6;color:var(--rose-d);display:block;margin-bottom:18px}
+.quote-tile blockquote{font-family:'Fraunces',serif;font-size:24px;line-height:1.35;font-style:italic;color:var(--ink)}
+.quote-tile .who{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
+.quote-tile .who b{color:var(--ink);font-size:15px}
+/* sections */
+section{padding:72px 0}
+.sec-head{max-width:680px;margin-bottom:40px}
+.sec-head h2{font-size:clamp(28px,3.4vw,40px);margin-top:12px}
+.sec-head p{color:var(--mut);margin-top:12px;font-size:16px}
+/* dor */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px}
+.card .n{font-family:'Fraunces',serif;font-size:15px;font-weight:700;color:var(--rose-d);letter-spacing:.08em}
+.card h3{font-size:20px;margin:10px 0 8px}
+.card p{font-size:15px;color:var(--mut)}
+/* areas */
+.areas{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.area-row{display:grid;grid-template-columns:72px 1fr;gap:24px;padding:30px 0;border-top:1px solid var(--line)}
+.area-row:first-of-type{border-top:0;padding-top:0}
+.area-row .num{font-family:'Fraunces',serif;font-size:44px;color:var(--rose-d);line-height:1}
+.area-row h3{font-size:24px;margin-bottom:8px}
+.area-row p{color:var(--mut);font-size:16px;max-width:720px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{font-size:13px;font-weight:700;color:var(--maroon-d);background:var(--rose-l);border-radius:999px;padding:6px 13px}
+.approach{margin-top:36px;background:var(--rose-l);border-radius:18px;padding:24px 28px;display:flex;gap:18px;align-items:flex-start}
+.approach b{color:var(--maroon-d)}
+.approach p{font-size:15px;color:var(--ink)}
+.approach .ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--maroon-d);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-size:24px}
+/* sobre */
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.arch{border-radius:260px 260px 24px 24px;overflow:hidden;box-shadow:0 24px 60px rgba(78,27,34,.2);border:6px solid #fff}
+.arch img{width:100%;height:640px;object-fit:cover;object-position:center 20%}
+.sobre-txt h2{font-size:clamp(28px,3.4vw,40px);margin:12px 0 16px}
+.sobre-txt p{color:var(--mut);font-size:16px;margin-bottom:14px}
+.sobre-txt p b{color:var(--ink)}
+.sobre-quote{margin-top:22px;padding:20px 24px;background:var(--rose-l);border-left:4px solid var(--rose-d);border-radius:0 16px 16px 0;font-family:'Fraunces',serif;font-style:italic;font-size:18px;line-height:1.45;color:var(--ink)}
+.sobre-list{margin-top:22px;display:grid;gap:10px}
+.sobre-list div{display:flex;gap:10px;font-size:15px;font-weight:600}
+.sobre-list span{color:var(--rose-d);font-weight:800}
+/* diferenciais */
+.diff-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.diff-item{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+.diff-item .ic{width:44px;height:44px;border-radius:12px;background:var(--rose-d);color:#fff;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.diff-item .ic svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.diff-item h3{font-size:17px;margin-bottom:6px}
+.diff-item p{font-size:14px;color:var(--mut)}
+/* band */
+.band{background:var(--maroon-d);color:#efe2db;border-radius:24px;padding:36px 40px;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.band h3{color:#fff;font-size:26px}
+.band h3 em{color:#e8b7a6}
+.band p{margin-top:8px;font-size:15px;color:#d8c3ba;max-width:560px}
+.band .btn{background:#fff;color:var(--maroon-d)}
+.band .btn:hover{background:var(--rose-l)}
+/* faq */
+.faq{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.faq-list{max-width:780px}
+.faq-item{border:1px solid var(--line);border-radius:16px;background:var(--cream);margin-bottom:10px;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;background:none;border:0;cursor:pointer;padding:16px 20px;font:inherit;font-size:16px;font-weight:700;color:var(--ink);text-align:left}
+.faq-q .plus{font-family:'Fraunces',serif;font-size:24px;color:var(--rose-d);line-height:1;flex:none;transition:.25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 20px 16px;font-size:15px;color:var(--mut)}
+/* contacto */
+.contacto-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.c-item{padding:14px 0;border-bottom:1px solid var(--line)}
+.c-item b{display:block;color:var(--rose-d);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
+.c-item span{font-size:17px}
+.c-item a:hover{color:var(--rose-d)}
+form{background:#fff;border-radius:20px;padding:30px;box-shadow:0 24px 60px rgba(78,27,34,.16)}
+form h3{font-size:24px;margin-bottom:8px}
+form p{color:var(--mut);font-size:15px;margin-bottom:20px}
+form label{display:block;font-size:13px;font-weight:700;color:var(--ink);margin:14px 0 6px}
+form input,form select{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:12px;font:inherit;font-size:15px;color:var(--ink);background:var(--cream)}
+form .btn{width:100%;justify-content:center;margin-top:20px}
+/* cta final */
+.cta-final{text-align:center;background:linear-gradient(180deg,var(--cream),#f0e3dc)}
+.cta-final h2{font-size:clamp(32px,4vw,48px)}
+.cta-final p{color:var(--mut);font-size:17px;margin:14px auto 28px;max-width:560px}
+/* footer */
+footer{background:var(--maroon-dd);color:#cbb4ae;padding:44px 0 30px}
+.ft-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;font-size:14px}
+.foot-brand img{height:44px;width:44px;border-radius:12px;margin-bottom:12px}
+.foot-brand b{color:#f7ece6;font-family:'Fraunces',serif;font-size:18px}
+.ft-grid a{color:#e0cfc8}
+.ft-grid a:hover{color:#fff}
+.ft-bottom{margin-top:32px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);font-size:13px;text-align:center}
+/* wa float */
+.wa-float{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(0,0,0,.3);z-index:60}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+@media(max-width:900px){
+  .hero-grid,.sobre-grid,.contacto-grid{grid-template-columns:1fr;gap:36px}
+  .cards,.diff-grid{grid-template-columns:1fr 1fr}
+  .arch img{height:480px}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--maroon-d);flex-direction:column;padding:18px 24px;gap:16px}
+  nav.open{display:flex}
+  .menu-btn{display:block}
+  .hd .btn{display:none}
+  .ft-grid{grid-template-columns:1fr;gap:20px}
+}
+@media(max-width:560px){
+  .cards,.diff-grid{grid-template-columns:1fr}
+  section{padding:56px 0}
+  .arch img{height:400px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#topo">
+      <img src="favicon.svg" alt="Monograma BF, Bárbara Fernandes">
+      <span><b>Bárbara Fernandes</b><span>Psicóloga Clínica</span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" type="button">Menu</button>
+    <nav id="mainNav">
+      <a href="#areas">Áreas</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#faq">Perguntas</a>
+      <a href="#contacto">Contactos</a>
+    </nav>
+    <a class="btn" href="https://wa.me/351960264802?text=Ol%C3%A1%2C%20Dra.%20B%C3%A1rbara%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20conversa." target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </div>
+</header>
+<main id="topo">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Psicologia Clínica em Faro e Online</span>
+      <h1>Um espaço seguro para cuidar da <em>sua saúde mental.</em></h1>
+      <p class="sub">Psicologia Clínica, TCC e EMDR para adultos, em Faro ou online.</p>
+      <p class="lead">Bárbara R. O. Fernandes é psicóloga clínica e da saúde, com formação em TCC e EMDR, e acompanha adultos com ansiedade, fobias e trauma. Tem a direção clínica da PSIFARO, em Faro. Fale no WhatsApp e marque uma primeira conversa de 30 minutos, sem compromisso.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://wa.me/351960264802?text=Ol%C3%A1%2C%20Dra.%20B%C3%A1rbara%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20conversa." target="_blank" rel="noopener"><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg><span>Falar no WhatsApp</span></a>
+        <p class="micro">Conversa direta com a psicóloga, sem compromisso.</p>
+      </div>
+      <div class="pills">
+        <span class="pill">OPP 19494</span>
+        <span class="pill">Faro e online</span>
+        <span class="pill">Primeira conversa de 30 min sem compromisso</span>
+      </div>
+    </div>
+    <div class="quote-tile">
+      <span class="qmark">&ldquo;</span>
+      <blockquote>Explicar o que a ciência sabe sobre ansiedade e trauma, de forma simples e com fontes.</blockquote>
+      <div class="who"><b>Bárbara R. O. Fernandes</b><br>Psicóloga Clínica, Faro</div>
+    </div>
+  </div>
+</section>
+
+<section class="dor" id="quando-procurar">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Quando procurar</span>
+      <h2>Há sinais que <em>não devem esperar.</em></h2>
+      <p>Quando a ansiedade, o medo ou uma memória difícil começam a limitar o dia a dia, falar com uma psicóloga pode ser o primeiro passo para voltar a sentir-se bem.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="n">01</span>
+        <h3>A ansiedade não dá tréguas</h3>
+        <p>Preocupação constante, dificuldade em dormir, tensão no corpo. A ansiedade pode crescer em silêncio até tomar conta de tudo.</p>
+      </div>
+      <div class="card">
+        <span class="n">02</span>
+        <h3>Um medo que limita a vida</h3>
+        <p>Fobias e medos que fazem evitar lugares, pessoas e situações, e que vão encolhendo a vida aos poucos.</p>
+      </div>
+      <div class="card">
+        <span class="n">03</span>
+        <h3>Um trauma que continua presente</h3>
+        <p>Uma memória difícil que volta, vezes sem conta, como se tivesse acontecido ontem. Há formas de a reprocessar e seguir em frente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Áreas de acompanhamento</span>
+      <h2>Um acompanhamento <em>para cada pessoa.</em></h2>
+      <p>Consultas de psicologia clínica para adultos, com TCC e EMDR, em Faro ou online, sempre com base científica e adaptadas a cada pessoa.</p>
+    </div>
+    <div class="area-row">
+      <div class="num">01</div>
+      <div>
+        <h3>Ansiedade</h3>
+        <p>Acompanhamento de adultos com ansiedade, com ferramentas práticas para compreender o que acontece e recuperar o controlo do dia a dia.</p>
+        <div class="chips">
+          <span class="chip">Ansiedade</span>
+          <span class="chip">Ataques de pânico</span>
+          <span class="chip">Depressão</span>
+          <span class="chip">Luto</span>
+        </div>
+      </div>
+    </div>
+    <div class="area-row">
+      <div class="num">02</div>
+      <div>
+        <h3>Fobias e medos</h3>
+        <p>Trabalho com fobias e medos que limitam a vida, para voltar a fazer o que hoje parece impossível.</p>
+        <div class="chips">
+          <span class="chip">Fobias</span>
+          <span class="chip">Medos</span>
+          <span class="chip">Evitar situações</span>
+        </div>
+      </div>
+    </div>
+    <div class="area-row">
+      <div class="num">03</div>
+      <div>
+        <h3>Trauma</h3>
+        <p>Com a EMDR, as memórias difíceis são reprocessadas para que possam ser recordadas como acontecimentos do passado.</p>
+        <div class="chips">
+          <span class="chip">EMDR</span>
+          <span class="chip">Trauma</span>
+          <span class="chip">Memórias difíceis</span>
+        </div>
+      </div>
+    </div>
+    <div class="area-row">
+      <div class="num">04</div>
+      <div>
+        <h3>Autoestima e insegurança</h3>
+        <p>Um caminho para lidar com a insegurança, a baixa autoestima e as mudanças de comportamento, com mais confiança em si.</p>
+        <div class="chips">
+          <span class="chip">Autoestima</span>
+          <span class="chip">Insegurança</span>
+          <span class="chip">Perturbações alimentares</span>
+        </div>
+      </div>
+    </div>
+    <div class="area-row">
+      <div class="num">05</div>
+      <div>
+        <h3>Avaliações forenses</h3>
+        <p>Avaliações psicológicas forenses, com a experiência de quem colabora com o Laboratório de Ciências Forenses e Psicológicas da Egas Moniz.</p>
+        <div class="chips">
+          <span class="chip">Avaliação psicológica</span>
+          <span class="chip">Psicologia forense</span>
+        </div>
+      </div>
+    </div>
+    <div class="approach">
+      <div class="ic">B</div>
+      <p><b>A primeira consulta serve para compreender o pedido, a história e os objetivos.</b> No fim, fica acordado um plano de acompanhamento, sempre com base científica e adaptado a cada pessoa.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sobre" id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="arch">
+      <img src="foto-barbara.svg" alt="Dra. Bárbara R. O. Fernandes, psicóloga clínica em Faro">
+    </div>
+    <div class="sobre-txt">
+      <span class="eyebrow">Sobre a Bárbara</span>
+      <h2>Uma psicóloga entre <em>a ciência e a escuta.</em></h2>
+      <p><b>Bárbara R. O. Fernandes é psicóloga clínica e da saúde, membro efetivo da Ordem dos Psicólogos Portugueses, cédula 19494.</b> Acompanha adultos com ansiedade, fobias e trauma, em Faro ou online, e tem a direção clínica da PSIFARO.</p>
+      <p>Licenciada e mestre em Psicologia pela Egas Moniz School of Health &amp; Science, com pós-graduação em Terapia Cognitivo-Comportamental e formação em EMDR, Nível II. Mantém colaboração com o Laboratório de Ciências Forenses e Psicológicas da Egas Moniz.</p>
+      <div class="sobre-quote">Um acompanhamento com base científica, adaptado a cada pessoa.</div>
+      <div class="sobre-list">
+        <div><span>✓</span> Licenciatura e mestrado em Psicologia, Egas Moniz</div>
+        <div><span>✓</span> Pós-graduação em Terapia Cognitivo-Comportamental</div>
+        <div><span>✓</span> Formação em EMDR, Nível II</div>
+        <div><span>✓</span> Direção clínica da PSIFARO, Faro</div>
+        <div><span>✓</span> Membro efetivo da OPP, cédula 19494</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Por que escolher</span>
+      <h2>Uma terapia <em>com rigor e proximidade.</em></h2>
+    </div>
+    <div class="diff-grid">
+      <div class="diff-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 7.7l5.4-.8z"/></svg></div>
+        <h3>Base científica</h3>
+        <p>Tudo o que se faz em consulta tem fundamento na ciência, explicado de forma simples e com fontes.</p>
+      </div>
+      <div class="diff-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3>TCC e EMDR</h3>
+        <p>Duas abordagens reconhecidas: a TCC para mudar padrões e a EMDR para reprocessar memórias difíceis.</p>
+      </div>
+      <div class="diff-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-9.5-9C.9 8.9 2.7 5.5 6 5.5c2 0 3.5 1.1 4.5 2.6.5.8 1.5.8 2 0C13.5 6.6 15 5.5 17 5.5c3.3 0 5.1 3.4 3.5 6.5-2 4.3-9.5 9-9.5 9z"/></svg></div>
+        <h3>Escuta sem julgamento</h3>
+        <p>Um espaço seguro para falar do que custa, sem pressa e sem julgamento.</p>
+      </div>
+      <div class="diff-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></div>
+        <h3>Presencial e online</h3>
+        <p>Consultas presenciais em Faro ou online, com a mesma atenção e o mesmo cuidado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <h3>A primeira conversa é de 30 minutos, <em>sem compromisso.</em></h3>
+        <p>Uma sessão de aconselhamento para quem ainda não tem a certeza de começar terapia. Fale no WhatsApp e marque a sua.</p>
+      </div>
+      <a class="btn" href="https://wa.me/351960264802?text=Ol%C3%A1%2C%20Dra.%20B%C3%A1rbara%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20conversa." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="como-funciona">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Do primeiro contacto <em>ao acompanhamento.</em></h2>
+      <p>Três passos simples, sem burocracia e sem compromisso na primeira conversa.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="n">01</span>
+        <h3>Fale no WhatsApp</h3>
+        <p>Envie uma mensagem ou preencha o formulário. A psicóloga responde e combinam uma conversa, sem compromisso.</p>
+      </div>
+      <div class="card">
+        <span class="n">02</span>
+        <h3>Sessão de aconselhamento</h3>
+        <p>Uma conversa de 30 minutos, sem compromisso, para perceber se a terapia faz sentido para si.</p>
+      </div>
+      <div class="card">
+        <span class="n">03</span>
+        <h3>Plano acordado</h3>
+        <p>Na primeira consulta fica acordado um plano de acompanhamento, com base científica e adaptado a cada pessoa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Perguntas frequentes</span>
+      <h2>Perguntas que <em>todos fazem.</em></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" type="button">Como funciona a primeira consulta?<span class="plus">+</span></button>
+        <div class="faq-a"><p>A primeira consulta serve para compreender o pedido, a história e os objetivos. No fim, fica acordado um plano de acompanhamento.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">O que é a EMDR?<span class="plus">+</span></button>
+        <div class="faq-a"><p>A EMDR é uma abordagem que ajuda a reprocessar memórias difíceis, para que possam ser recordadas como acontecimentos do passado.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">O que é a TCC?<span class="plus">+</span></button>
+        <div class="faq-a"><p>A Terapia Cognitivo-Comportamental ajuda a compreender como os pensamentos, as emoções e os comportamentos interagem e como mudar os problemas.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">As consultas podem ser online?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Sim. As consultas são presenciais em Faro ou online, com a mesma atenção e o mesmo cuidado.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">Como marco uma conversa?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Pelo WhatsApp, no 960 264 802, ou pelo formulário desta página. A mensagem chega pronta, com as informações organizadas.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contacto" id="contacto">
+  <div class="wrap contacto-grid">
+    <div>
+      <span class="eyebrow">Contactos</span>
+      <h2 style="font-size:clamp(28px,3.4vw,40px);margin:12px 0 20px">Marque uma <em>conversa.</em></h2>
+      <div class="c-item"><b>Telemóvel</b><span><a href="https://wa.me/351960264802" target="_blank" rel="noopener">+351 960 264 802</a></span></div>
+      <div class="c-item"><b>Email</b><span><a href="mailto:bfernandes@psifaro.pt">bfernandes@psifaro.pt</a></span></div>
+      <div class="c-item"><b>Instagram</b><span><a href="https://www.instagram.com/barbararofernandes" target="_blank" rel="noopener">@barbararofernandes</a></span></div>
+      <div class="c-item"><b>Atendimento</b><span>Presencial em Faro (PSIFARO) e online</span></div>
+      <div class="c-item"><b>Horário</b><span>Segunda a sexta, 9h às 13h e 14h às 19h, com quarta e sexta até às 18h</span></div>
+    </div>
+    <form id="waForm">
+      <h3>Quero marcar uma conversa</h3>
+      <p>Preencha e a mensagem chega pronta no WhatsApp da psicóloga, com as informações organizadas.</p>
+      <label for="cNome">O seu nome</label>
+      <input id="cNome" type="text" placeholder="Como devo tratá-la ou tratá-lo?">
+      <label for="cAssunto">Assunto</label>
+      <select id="cAssunto">
+        <option value="Ansiedade">Ansiedade</option>
+        <option value="Fobias e medos">Fobias e medos</option>
+        <option value="Trauma">Trauma</option>
+        <option value="Autoestima e insegurança">Autoestima e insegurança</option>
+        <option value="Avaliação forense">Avaliação forense</option>
+        <option value="Outro assunto">Outro assunto</option>
+      </select>
+      <button class="btn" type="submit"><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg><span>Enviar no WhatsApp</span></button>
+    </form>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="wrap">
+    <h2>Um espaço seguro para <em>cuidar de si.</em></h2>
+    <p>Ansiedade, fobias e trauma têm acompanhamento. Fale no WhatsApp e marque uma primeira conversa de 30 minutos, sem compromisso.</p>
+    <a class="btn" href="https://wa.me/351960264802?text=Ol%C3%A1%2C%20Dra.%20B%C3%A1rbara%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20conversa." target="_blank" rel="noopener"><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg><span>Falar no WhatsApp</span></a>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap ft-grid">
+    <div class="foot-brand">
+      <img src="favicon.svg" alt="Monograma BF, Bárbara Fernandes">
+      <b>Bárbara R. O. Fernandes</b>
+      <p style="margin-top:8px">Psicóloga Clínica e da Saúde em Faro e online. TCC e EMDR para adultos com ansiedade, fobias e trauma. OPP 19494.</p>
+    </div>
+    <div>
+      <b style="color:#f7ece6">Navegação</b>
+      <p style="margin-top:10px"><a href="#areas">Áreas</a></p>
+      <p><a href="#sobre">Sobre</a></p>
+      <p><a href="#como-funciona">Como funciona</a></p>
+      <p><a href="#faq">Perguntas</a></p>
+    </div>
+    <div>
+      <b style="color:#f7ece6">Contactos</b>
+      <p style="margin-top:10px"><a href="https://wa.me/351960264802" target="_blank" rel="noopener">+351 960 264 802</a></p>
+      <p><a href="mailto:bfernandes@psifaro.pt">bfernandes@psifaro.pt</a></p>
+      <p><a href="https://www.instagram.com/barbararofernandes" target="_blank" rel="noopener">@barbararofernandes</a></p>
+      <p>Faro (PSIFARO) e online</p>
+    </div>
+  </div>
+  <div class="wrap ft-bottom">© 2026 Bárbara R. O. Fernandes, Psicóloga Clínica, Faro. Site de demonstração.</div>
+</footer>
+<a class="wa-float" href="https://wa.me/351960264802?text=Ol%C3%A1%2C%20Dra.%20B%C3%A1rbara%2C%20tudo%20bem%3F%20Gostaria%20de%20marcar%20uma%20conversa." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg></a>
+<script>
+document.getElementById('menuBtn').addEventListener('click', function(){document.getElementById('mainNav').classList.toggle('open');});
+document.querySelectorAll('#mainNav a').forEach(function(a){a.addEventListener('click', function(){document.getElementById('mainNav').classList.remove('open');});});
+document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('click', function(){var item = btn.parentElement; var ans = item.querySelector('.faq-a'); var open = item.classList.toggle('open'); ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px';});});
+document.getElementById('waForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var nome = document.getElementById('cNome').value.trim();
+  var assunto = document.getElementById('cAssunto').value;
+  var texto = 'Olá, Dra. Bárbara, tudo bem? Gostaria de marcar uma conversa. Assunto: ' + assunto + '.';
+  if (nome) { texto = 'Olá, Dra. Bárbara, tudo bem? O meu nome é ' + nome + '. Assunto: ' + assunto + '. Gostaria de marcar uma conversa.'; }
+  window.open('https://wa.me/351960264802?text=' + encodeURIComponent(texto), '_blank');
+});
+</script>
+</body>
+</html>
